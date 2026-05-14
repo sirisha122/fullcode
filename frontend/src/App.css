@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}

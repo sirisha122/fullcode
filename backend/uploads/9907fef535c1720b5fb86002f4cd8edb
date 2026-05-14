@@ -1,0 +1,11 @@
+name,code,department,semester,requiresLab,duration,requiredVenueType
+Discrete Mathematics & Graph Theory,DMGT,Mathematics,III,FALSE,5,ClassRoom
+Managerial Economics and Financial Analysis,MEFA,MBA,III,FALSE,5,ClassRoom
+Computer Organization,CO,CSE,III,FALSE,5,ClassRoom
+Advanced Data Structures & Algorithms,ADS,CSE,III,FALSE,5,ClassRoom
+Database Management Systems,DBMS,CSE,III,FALSE,5,ClassRoom
+Advanced Data Structures & Algorithms Lab,ADS requiresLab,CSE,III,TRUE,3,ClassRoom
+Database Management Systems Lab, DBMS Lab,CSE,III,TRUE,3,ClassRoom
+Python Programming ,PP Lab,CSE,III,TRUE,3,ClassRoom
+CRT, CRT, CSE,III,FALSE,3,ClassRoom 
+Counseling, Counseling, CSE,III,FALSE,1,ClassRoom 
